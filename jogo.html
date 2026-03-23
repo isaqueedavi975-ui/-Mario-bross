@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Jogo - Mario Bros</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>Mario Bros</header>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="personagens.html">Personagens</a>
+        <a href="jogo.html">Jogo</a>
+    </nav>
+
+    <h1>Jogue Mario Bros</h1>
+    <p>Selecione um personagem para começar!</p>
+
+    <div>
+        <button onclick="mudarPersonagem('mario')">Mario</button>
+        <button onclick="mudarPersonagem('luigi')">Luigi</button>
+        <button onclick="mudarPersonagem('peach')">Peach</button>
+        <button onclick="mudarPersonagem('bowser')">Bowser</button>
+    </div>
+
+    <div id="game-container">
+        <img id="personagem-jogo" src="https://clipart-library.com/img1/129195.png" width="200">
+    </div>
+
+    <script>
+        function mudarPersonagem(nome) {
+            const img = document.getElementById("personagem-jogo");
+
+            if(nome === "mario")
+                img.src = "https://clipart-library.com/img1/129195.png";
+            if(nome === "luigi")
+                img.src = "https://clipart-library.com/img1/153163.png";
+            if(nome === "peach")
+                img.src = "https://clipart-library.com/img1/108053.png";
+            if(nome === "bowser")
+                img.src = "https://clipart-library.com/img1/20231.png";
+        }
+    </script>
+</body>
+</html>
